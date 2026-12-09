@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio showcasing engineering, digital projects and automation solutions.">
+  <title>My Portfolio | Engineering & Digital Solutions</title>
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --surface: #101a2b;
+      --cyan: #00d5e8;
+      --text: #f3f7ff;
+      --muted: #9ba9bd;
+      --border: rgba(255,255,255,.09);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1100px, 90%); margin: auto; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(8,13,24,.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 70px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo { font-size: 22px; font-weight: bold; }
+    .logo span, .accent { color: var(--cyan); }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--cyan); }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      padding: 90px 0;
+      background:
+        radial-gradient(ellipse at 80% 30%, rgba(0,213,232,.12), transparent 45%);
+    }
+
+    .eyebrow {
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.12;
+      margin: 20px 0;
+    }
+
+    .hero p, .section-intro {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: 17px;
+    }
+
+    .actions { display: flex; gap: 15px; margin-top: 30px; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border: 1px solid var(--cyan);
+      border-radius: 6px;
+      color: var(--cyan);
+      font-weight: bold;
+      transition: .2s;
+    }
+
+    .btn.primary { background: var(--cyan); color: #06111b; }
+    .btn:hover { transform: translateY(-3px); }
+
+    section { padding: 85px 0; scroll-margin-top: 70px; }
+
+    .section-title { font-size: 34px; margin-bottom: 12px; }
+    .section-intro { margin-bottom: 35px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+      transition: .25s;
+    }
+
+    .card:hover {
+      border-color: var(--cyan);
+      transform: translateY(-4px);
+    }
+
+    .card h3 { margin-bottom: 10px; font-size: 20px; }
+    .card p { color: var(--muted); }
+    .tag {
+      display: inline-block;
+      margin: 15px 5px 0 0;
+      padding: 5px 10px;
+      border-radius: 4px;
+      background: rgba(0,213,232,.09);
+      color: var(--cyan);
+      font-size: 12px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      padding: 12px 18px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 7px;
+      color: var(--muted);
+    }
+
+    .contact-box {
+      background: linear-gradient(120deg, #102438, #101a2b);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 35px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 25px 0;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      .nav-links { gap: 12px; font-size: 12px; flex-wrap: wrap; justify-content: flex-end; }
+      .grid { grid-template-columns: 1fr; }
+      nav { padding: 15px 0; }
+      .logo { font-size: 18px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">PORT<span>FOLIO.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="eyebrow">Engineering · Digital Solutions · Automation</div>
+      <h1>Building ideas<br>into <span class="accent">real solutions.</span></h1>
+      <p>
+        I am an Industrial Electricity Master's student interested in
+        engineering, digital technologies and automation. I enjoy
+        combining technical knowledge with practical solutions.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore My Projects</a>
+        <a class="btn" href="#contact">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="eyebrow">Who I Am</div>
+      <h2 class="section-title">About Me</h2>
+      <p class="section-intro">
+        I am currently pursuing a Master's degree in Industrial Electricity.
+        My interests include electrical engineering, digital transformation,
+        automation systems and technology-driven projects.
+      </p>
+      <div class="card">
+        <h3>Engineering meets digital innovation</h3>
+        <p>
+          Through academic work and practical projects, I am developing
+          experience in technical problem-solving, digital tools,
+          project coordination and building useful online systems.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="eyebrow">Selected Work</div>
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-intro">
+        Practical projects combining digital development, event operations
+        and engineering interests.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <h3>AUTOMA 3rd Edition — Event Website</h3>
+          <p>
+            A public-facing event website presenting the event,
+            its speakers, highlights, gallery and impact.
+          </p>
+          <span class="tag">Wix</span>
+          <span class="tag">Web Design</span>
+          <span class="tag">Event Website</span>
+          <p style="margin-top:18px">
+            <a class="accent" href="https://automa3rdedition.wixsite.com/automa-3rd-edition" target="_blank" rel="noopener">
+              View Website ↗
+            </a>
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>AUTOMA — Digital Registration & QR Check-in</h3>
+          <p>
+            A digital workflow created to support participant registration
+            and event check-in using QR codes and a database.
+          </p>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Supabase</span>
+          <span class="tag">Netlify</span>
+          <span class="tag">Google Apps Script</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="eyebrow">My Toolkit</div>
+      <h2 class="section-title">Skills & Technologies</h2>
+      <p class="section-intro">
+        Technologies and tools used in my projects and academic work.
+      </p>
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Supabase</span>
+        <span class="skill">Netlify</span>
+        <span class="skill">Google Sheets</span>
+        <span class="skill">Google Apps Script</span>
+        <span class="skill">Google Forms</span>
+        <span class="skill">Wix</span>
+        <span class="skill">ETAP</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <div class="eyebrow">Academic Background</div>
+      <h2 class="section-title">Education</h2>
+      <div class="card">
+        <h3>Master's Degree — Industrial Electricity</h3>
+        <p>Master 2 · Add your university name and graduation year.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div class="eyebrow">Let's Connect</div>
+        <h2 class="section-title">Have a project in mind?</h2>
+        <p class="section-intro">
+          I am open to professional opportunities, internships,
+          collaborations and freelance projects.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:YOUR-EMAIL@example.com">Email Me</a>
+          <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 My Portfolio. Built with HTML, CSS & JavaScript.
+  </div>
+</footer>
+
+</body>
+</html>
